@@ -5,7 +5,7 @@
 // The exercise file will be reloaded when you change one of the lines below!
 // Try adding a new `println!` and check the updated output in the terminal.
 
-fn main() {
+fn main() { 
     println!(r#"       Welcome to...                      "#);
     println!(r#"                 _   _ _                  "#);
     println!(r#"  _ __ _   _ ___| |_| (_)_ __   __ _ ___  "#);
